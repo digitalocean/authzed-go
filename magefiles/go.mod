@@ -1,4 +1,4 @@
-module github.com/authzed/authzed-go/magefiles
+module github.com/mike-chittenden/authzed-go/magefiles
 
 go 1.27.0
 
