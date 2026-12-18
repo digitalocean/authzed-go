@@ -334,7 +334,7 @@ const file_authzed_api_v0_developer_proto_rawDesc = "" +
 	"\x10DeveloperService\x12F\n" +
 	"\x05Share\x12\x1c.authzed.api.v0.ShareRequest\x1a\x1d.authzed.api.v0.ShareResponse\"\x00\x12Y\n" +
 	"\fLookupShared\x12\".authzed.api.v0.LookupShareRequest\x1a#.authzed.api.v0.LookupShareResponse\"\x00BH\n" +
-	"\x12com.authzed.api.v0Z2github.com/digitalocean/authzed-go/proto/authzed/api/v0b\x06proto3"
+	"\x12com.authzed.api.v0Z2github.com/authzed/authzed-go/proto/authzed/api/v0b\x06proto3"
 
 var (
 	file_authzed_api_v0_developer_proto_rawDescOnce sync.Once

@@ -1,4 +1,4 @@
-module github.com/digitalocean/authzed-go/magefiles
+module github.com/authzed/authzed-go/magefiles
 
 go 1.27.0
 

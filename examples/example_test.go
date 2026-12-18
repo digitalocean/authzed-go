@@ -28,8 +28,8 @@ import (
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/protobuf/types/known/structpb"
 
-	v1 "github.com/digitalocean/authzed-go/proto/authzed/api/v1"
-	"github.com/digitalocean/authzed-go/v1"
+	v1 "github.com/authzed/authzed-go/proto/authzed/api/v1"
+	"github.com/authzed/authzed-go/v1"
 )
 
 // Example_connectToAuthzed demonstrates how to connect to Authzed's hosted service.

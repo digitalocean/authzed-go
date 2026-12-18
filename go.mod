@@ -1,4 +1,4 @@
-module github.com/digitalocean/authzed-go
+module github.com/authzed/authzed-go
 
 go 1.27.0
 
