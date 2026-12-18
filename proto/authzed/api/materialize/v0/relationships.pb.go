@@ -8,8 +8,8 @@ package v0
 
 import (
 	_ "buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go/buf/validate"
+	v1 "github.com/digitalocean/authzed-go/proto/authzed/api/v1"
 	_ "github.com/envoyproxy/protoc-gen-validate/validate"
-	v1 "github.com/mike-chittenden/authzed-go/proto/authzed/api/v1"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"
@@ -134,8 +134,8 @@ const file_authzed_api_materialize_v0_relationships_proto_rawDesc = "" +
 	"\x12relationship_count\x18\x01 \x01(\x04R\x11relationshipCount\x12A\n" +
 	"\aread_at\x18\x02 \x01(\v2\x18.authzed.api.v1.ZedTokenB\x0e\xfaB\x05\x8a\x01\x02\x10\x01\xbaH\x03\xc8\x01\x01R\x06readAt2\xda\x01\n" +
 	"\x14RelationshipsService\x12\xc1\x01\n" +
-	"&ExperimentalCountRelationshipsByFilter\x12I.authzed.api.materialize.v0.ExperimentalCountRelationshipsByFilterRequest\x1aJ.authzed.api.materialize.v0.ExperimentalCountRelationshipsByFilterResponse\"\x00Bj\n" +
-	"\x1ecom.authzed.api.materialize.v0P\x01ZFgithub.com/mike-chittenden/authzed-go/proto/authzed/api/materialize/v0b\x06proto3"
+	"&ExperimentalCountRelationshipsByFilter\x12I.authzed.api.materialize.v0.ExperimentalCountRelationshipsByFilterRequest\x1aJ.authzed.api.materialize.v0.ExperimentalCountRelationshipsByFilterResponse\"\x00Bg\n" +
+	"\x1ecom.authzed.api.materialize.v0P\x01ZCgithub.com/digitalocean/authzed-go/proto/authzed/api/materialize/v0b\x06proto3"
 
 var (
 	file_authzed_api_materialize_v0_relationships_proto_rawDescOnce sync.Once

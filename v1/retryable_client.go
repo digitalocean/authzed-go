@@ -12,7 +12,7 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	v1 "github.com/mike-chittenden/authzed-go/proto/authzed/api/v1"
+	v1 "github.com/digitalocean/authzed-go/proto/authzed/api/v1"
 )
 
 // ConflictStrategy is an enumeration type that represents the strategy to be used
