@@ -29,7 +29,8 @@ const (
 
 // Proto runs proto codegen
 func (Gen) Proto() error {
-	bufRef := BufRepository + ":" + BufTag
+	// bufRef := BufRepository + ":" + BufTag
+	bufRef := "/Users/mchittenden/code/do/api"
 	fmt.Println("generating", bufRef)
 	if err := runDirV("magefiles", "go", "run", "github.com/bufbuild/buf/cmd/buf", "generate", "--template", "buf.gen.yaml", bufRef); err != nil {
 		return err

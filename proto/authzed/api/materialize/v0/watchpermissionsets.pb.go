@@ -7,7 +7,7 @@
 package v0
 
 import (
-	v1 "github.com/authzed/authzed-go/proto/authzed/api/v1"
+	v1 "github.com/mike-chittenden/authzed-go/proto/authzed/api/v1"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	timestamppb "google.golang.org/protobuf/types/known/timestamppb"
@@ -1043,8 +1043,8 @@ const file_authzed_api_materialize_v0_watchpermissionsets_proto_rawDesc = "" +
 	"\x1aWatchPermissionSetsService\x12\x8a\x01\n" +
 	"\x13WatchPermissionSets\x126.authzed.api.materialize.v0.WatchPermissionSetsRequest\x1a7.authzed.api.materialize.v0.WatchPermissionSetsResponse\"\x000\x01\x12\x8d\x01\n" +
 	"\x14LookupPermissionSets\x127.authzed.api.materialize.v0.LookupPermissionSetsRequest\x1a8.authzed.api.materialize.v0.LookupPermissionSetsResponse\"\x000\x01\x12\x91\x01\n" +
-	"\x16DownloadPermissionSets\x129.authzed.api.materialize.v0.DownloadPermissionSetsRequest\x1a:.authzed.api.materialize.v0.DownloadPermissionSetsResponse\"\x00Bb\n" +
-	"\x1ecom.authzed.api.materialize.v0P\x01Z>github.com/authzed/authzed-go/proto/authzed/api/materialize/v0b\x06proto3"
+	"\x16DownloadPermissionSets\x129.authzed.api.materialize.v0.DownloadPermissionSetsRequest\x1a:.authzed.api.materialize.v0.DownloadPermissionSetsResponse\"\x00Bj\n" +
+	"\x1ecom.authzed.api.materialize.v0P\x01ZFgithub.com/mike-chittenden/authzed-go/proto/authzed/api/materialize/v0b\x06proto3"
 
 var (
 	file_authzed_api_materialize_v0_watchpermissionsets_proto_rawDescOnce sync.Once

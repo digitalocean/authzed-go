@@ -7,7 +7,7 @@
 package v0
 
 import (
-	v1 "github.com/authzed/authzed-go/proto/authzed/api/v1"
+	v1 "github.com/mike-chittenden/authzed-go/proto/authzed/api/v1"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"
@@ -409,8 +409,8 @@ const file_authzed_api_materialize_v0_watchpermissions_proto_rawDesc = "" +
 	"\x1dPERMISSIONSHIP_HAS_PERMISSION\x10\x02\x12)\n" +
 	"%PERMISSIONSHIP_CONDITIONAL_PERMISSION\x10\x032\xa0\x01\n" +
 	"\x17WatchPermissionsService\x12\x84\x01\n" +
-	"\x10WatchPermissions\x123.authzed.api.materialize.v0.WatchPermissionsRequest\x1a4.authzed.api.materialize.v0.WatchPermissionsResponse\"\x03\x88\x02\x010\x01Bb\n" +
-	"\x1ecom.authzed.api.materialize.v0P\x01Z>github.com/authzed/authzed-go/proto/authzed/api/materialize/v0b\x06proto3"
+	"\x10WatchPermissions\x123.authzed.api.materialize.v0.WatchPermissionsRequest\x1a4.authzed.api.materialize.v0.WatchPermissionsResponse\"\x03\x88\x02\x010\x01Bj\n" +
+	"\x1ecom.authzed.api.materialize.v0P\x01ZFgithub.com/mike-chittenden/authzed-go/proto/authzed/api/materialize/v0b\x06proto3"
 
 var (
 	file_authzed_api_materialize_v0_watchpermissions_proto_rawDescOnce sync.Once

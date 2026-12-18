@@ -6,7 +6,7 @@ package v0
 
 import (
 	fmt "fmt"
-	v1 "github.com/authzed/authzed-go/proto/authzed/api/v1"
+	v1 "github.com/mike-chittenden/authzed-go/proto/authzed/api/v1"
 	protohelpers "github.com/planetscale/vtprotobuf/protohelpers"
 	timestamppb1 "github.com/planetscale/vtprotobuf/types/known/timestamppb"
 	proto "google.golang.org/protobuf/proto"

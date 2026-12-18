@@ -17,8 +17,8 @@ import (
 
 	"go.uber.org/goleak"
 
-	v1 "github.com/authzed/authzed-go/proto/authzed/api/v1"
-	"github.com/authzed/authzed-go/v1"
+	v1 "github.com/mike-chittenden/authzed-go/proto/authzed/api/v1"
+	"github.com/mike-chittenden/authzed-go/v1"
 )
 
 var fullyConsistent = &v1.Consistency{Requirement: &v1.Consistency_FullyConsistent{FullyConsistent: true}}

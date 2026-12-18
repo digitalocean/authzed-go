@@ -8,8 +8,8 @@ package v0
 
 import (
 	_ "buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go/buf/validate"
-	v1 "github.com/authzed/authzed-go/proto/authzed/api/v1"
 	_ "github.com/envoyproxy/protoc-gen-validate/validate"
+	v1 "github.com/mike-chittenden/authzed-go/proto/authzed/api/v1"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"
@@ -180,8 +180,8 @@ const file_authzed_api_materialize_v0_roaringlookupresources_proto_rawDesc = "" 
 	"\vat_revision\x18\x03 \x01(\v2\x18.authzed.api.v1.ZedTokenB\x0e\xfaB\x05\x8a\x01\x02\x10\x01\xbaH\x03\xc8\x01\x01R\n" +
 	"atRevision2\xd7\x01\n" +
 	"\x1dRoaringLookupResourcesService\x12\xb5\x01\n" +
-	"\"ExperimentalRoaringLookupResources\x12E.authzed.api.materialize.v0.ExperimentalRoaringLookupResourcesRequest\x1aF.authzed.api.materialize.v0.ExperimentalRoaringLookupResourcesResponse\"\x00Bb\n" +
-	"\x1ecom.authzed.api.materialize.v0P\x01Z>github.com/authzed/authzed-go/proto/authzed/api/materialize/v0b\x06proto3"
+	"\"ExperimentalRoaringLookupResources\x12E.authzed.api.materialize.v0.ExperimentalRoaringLookupResourcesRequest\x1aF.authzed.api.materialize.v0.ExperimentalRoaringLookupResourcesResponse\"\x00Bj\n" +
+	"\x1ecom.authzed.api.materialize.v0P\x01ZFgithub.com/mike-chittenden/authzed-go/proto/authzed/api/materialize/v0b\x06proto3"
 
 var (
 	file_authzed_api_materialize_v0_roaringlookupresources_proto_rawDescOnce sync.Once
